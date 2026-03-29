@@ -25,6 +25,7 @@ const Navbar = () => {
                     </ul>
                 </div>
 
+
                 <div className="actions">
                     <button onClick={handleAuthClick}>Login</button>
 
